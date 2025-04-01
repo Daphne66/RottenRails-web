@@ -1,0 +1,9 @@
+/* /index.php 200!
+/api/* /index.php 200!
+/storage/* /index.php 200!
+/css/* /css/:splat 200
+/js/* /js/:splat 200
+/images/* /images/:splat 200
+/fonts/* /fonts/:splat 200
+/favicon.ico /favicon.ico 200
+/robots.txt /robots.txt 200

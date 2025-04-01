@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Rotten Rails</title>
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="keywords" content="">
+	<meta name="description" content="">
+    <!-- 
+	Workforce CSS Template
+	https://templatemo.com/tm-461-workforce
+    -->
+	<link href='http://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+	<link rel="stylesheet" href="css/animate.min.css">
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/font-awesome.min.css">		
+	<link rel="stylesheet" href="css/templatemo-style.css">
+</head>
+<body data-spy="scroll" data-offset="50" data-target=".navbar-collapse">
+	<div class="preloader">
+		<div class="sk-spinner sk-spinner-rotating-plane"></div>
+	</div>
+	<nav class="navbar navbar-fixed-top custom-navbar bg-dark" role="navigation"> 
+		<div class="container">
+			<div class="navbar-header">
+				<button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+					<span class="icon icon-bar"></span>
+					<span class="icon icon-bar"></span>
+					<span class="icon icon-bar"></span>
+				</button>
+				<a href="#" class="navbar-brand">Rotten Rails</a>
+			</div>
+			<div class="collapse navbar-collapse">
+				<ul class="nav navbar-nav navbar-right">
+					<li><a href="#service" class="smoothScroll">Acerca de nosotros</a></li>
+					<li><a href="#about" class="smoothScroll">Tráiler</a></li>
+					<li><a href="#portfolio" class="smoothScroll">FAQs</a></li>
+					<li><a href="#contact" class="smoothScroll">Contáctanos</a></li>
+					<li><a href="#cart"><i class="fa fa-shopping-cart"></i> Carrito</a></li>
+					
+					<!-- Botón de búsqueda -->
+					<li>
+						<form class="navbar-form navbar-right" role="search">
+							<div class="input-group">
+								<input type="text" class="form-control" placeholder="Buscar..." aria-label="Buscar">
+								<span class="input-group-btn">
+									<button class="btn btn-primary" type="submit">
+										<i class="fa fa-search"></i>
+									</button>
+								</span>
+							</div>
+						</form>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+	
+	
+	</nav>
+	<!-- start home -->
+	<section id="home">
+		<div class="overlay">
+			<div class="flexslider">
+				<ul class="slides">
+					<li>
+						<img src="images/vias.jpg" alt="Slide 1">
+						<div class="slider-caption">
+							<div class="templatemo_homewrapper">
+								<h3 class="wow bounceIn"></h3>
+								<h1 class="wow bounce">Ellos no descansan</h1>
+								<h2 class="wow bounce color-titulo">
+									Tú tampoco deberías
+								
+								</h2>
+								<a href="#portfolio" class="smoothScroll templatemo-slider-btn btn btn-default">Descarga</a>
+							</div>
+						</div>
+					</li>
+					
+				</ul>
+			</div>
+		</div>
+	</section>
+	<!-- end home -->
+
+	<section id="buy-game">
+		<div class="container">
+			<div class="row">
+				<!-- Imagen del videojuego y detalles -->
+				<div class="col-md-6">
+					<img src="images/JUEGO.jpg" alt="Videojuego" class="img-fluid" style="border-radius: 8px;">
+				</div>
+				<div class="col-md-6 LETRASSS">
+					<h2 class="LETRASSS">Rotten Rails: Shooter VR</h2>
+					<p class="price">$49.99 USD</p>
+					<p class="LETRASSS">¡Prepárate para una experiencia única! Juega en un mundo de realidad virtual enfrentándote a hordas de zombies en el shooter más emocionante de todos los tiempos. Personaliza tus armas, enfrenta enemigos y sobrevive.</p>
+	
+					<!-- Botón para agregar al carrito -->
+					<button class="btn btn-success" id="add-to-cart" onclick="addToCart()">
+						<i class="fa fa-shopping-cart"></i> Agregar al carrito
+					</button>
+				</div>
+			</div>
+		</div>
+	</section>
+	
+
+
+
+
+
+
+
+	<!-- start service -->
+	<section id="service">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 text-center wow bounceIn">
+					<h2>Rotten Rails</h2>
+					<hr>
+					<h4>Shooter en Realidad Virtual con Zombies</h4>
+				</div>
+		
+				<!-- Punto 1: Inmersión total en VR -->
+				<div class="col-md-6 col-sm-6">
+					<div class="media">
+						<div class="media-object media-left wow fadeIn" data-wow-delay="0.6s">
+							<img src="images/VIRTUAL.jpeg" alt="Inmersión VR" class="img-fluid" style="max-width: 100%; height: auto; border-radius: 8px;">
+						</div>
+						<div class="media-body">
+							<h3 class="media-heading">Inmersión Total en Realidad Virtual</h3>
+							<p>Experimenta una realidad alternativa donde serás el protagonista. Vive la acción como nunca antes con la tecnología de realidad virtual más avanzada.</p>
+						</div>
+					</div>
+				</div>
+		
+				<!-- Punto 2: Acción intensiva y combate -->
+				<div class="col-md-6 col-sm-6">
+					<div class="media">
+						<div class="media-object media-left wow fadeIn" data-wow-delay="0.6s">
+							<img src="images/ACCION.jpg" alt="Acción y combate intensivo" class="img-fluid" style="max-width: 100%; height: auto; border-radius: 8px;">
+						</div>
+						<div class="media-body">
+							<h3 class="media-heading">Acción y Combate Intensivo</h3>
+							<p>¡No hay tiempo que perder! Enfréntate a hordas de zombies mientras usas tus habilidades de disparo en un combate sin igual. ¿Estás listo para la acción?</p>
+						</div>
+					</div>
+				</div>
+		
+				<!-- Punto 3: Hordas de Zombies -->
+				<div class="col-md-6 col-sm-6">
+					<div class="media">
+						<div class="media-object media-left wow fadeIn" data-wow-delay="0.6s">
+							<img src="images/ZOMBIES.jpg" alt="Hordas de Zombies" class="img-fluid" style="max-width: 100%; height: auto; border-radius: 8px;">
+						</div>
+						<div class="media-body">
+							<h3 class="media-heading">Hordas de Zombies</h3>
+							<p>Sobrevive a oleadas de zombies, cada una más difícil que la anterior. Prepárate para un desafío épico donde tu supervivencia depende de tus habilidades.</p>
+						</div>
+					</div>
+				</div>
+		
+				<!-- Punto 4: Personalización de armas -->
+				<div class="col-md-6 col-sm-6">
+					<div class="media">
+						<div class="media-object media-left wow fadeIn" data-wow-delay="0.6s">
+							<img src="images/ARMAS.jpg" alt="Personalización de Armas" class="img-fluid" style="max-width: 100%; height: auto; border-radius: 8px;">
+						</div>
+						<div class="media-body">
+							<h3 class="media-heading">Personalización de Armas</h3>
+							<p>Modifica y mejora tus armas para adaptarlas a tu estilo de juego. Aumenta el poder de tus disparos y mejora tu precisión en cada misión.</p>
+						</div>
+					</div>
+				</div>
+		
+			</div>
+		</div>
+	</section>
+	
+	
+	
+	<!-- end service -->
+	<!-- start divider -->
+	<div class="divider">
+		<div class="overlay">
+			<div class="container">
+				<div class="row">
+					<div class="divider-des">
+						<h3 class="text-uppercase">Registrate ya</h3>
+						<p>No te quedes sin la oportunidad de probar este grandioso juego.</p>
+						<button class="btn btn-default text-uppercase">Descárgalo</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- end divider -->
+	<!-- start about -->
+	<section id="about">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 wow bounceIn">
+					<h2>Trailer</h2>
+					<hr>
+					<h4>Una muestra de lo que se viene 🤯</h4>
+				</div>
+			</div>
+			<div class="video-container">
+				<video controls>
+				  <source src="images/TRAILERH.mp4" type="video/mp4">
+				  Tu navegador no soporta el formato de video.
+				</video>
+			  </div>
+			  
+			
+		</div>
+	</section>
+	<!-- end about -->
+	<!-- start portfolio -->
+	<section id="faq">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="wow bounceIn">
+						<h2 class="wow bounceIn">Preguntas Frecuentes</h2>
+						<hr>
+						<h4>Respuestas a las preguntas más comunes</h4>
+					</div>
+					<div class="faq-wrapper wow fadeIn" data-wow-delay="0.6s">
+						<div class="faq-item">
+							<h5 class="faq-question">¿Cómo puedo contactar con soporte?</h5>
+							<p class="faq-answer">Puedes ponerte en contacto con nuestro equipo de soporte a través de nuestro formulario en línea, o por correo electrónico a soporte@ejemplo.com.</p>
+						</div>
+						<div class="faq-item">
+							<h5 class="faq-question">¿Ofrecen garantía en los productos?</h5>
+							<p class="faq-answer">Sí, todos nuestros productos tienen una garantía de 12 meses a partir de la fecha de compra. Para más detalles, consulta nuestra política de garantía.</p>
+						</div>
+						<div class="faq-item">
+							<h5 class="faq-question">¿Cómo puedo devolver un artículo?</h5>
+							<p class="faq-answer">Puedes devolver cualquier artículo dentro de los 30 días posteriores a la compra. Para obtener más información sobre el proceso, consulta nuestra política de devoluciones.</p>
+						</div>
+						<div class="faq-item">
+							<h5 class="faq-question">¿Cuáles son los métodos de pago aceptados?</h5>
+							<p class="faq-answer">Aceptamos pagos mediante tarjetas de crédito, PayPal y transferencias bancarias. Todos los pagos son seguros y están protegidos.</p>
+						</div>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<!-- end portfolio -->
+	<!-- start contact -->
+	<section id="contact">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<div class="wow bounceIn">
+						<h2 class="wow bounceIn">Contáctanos</h2>
+						<hr>
+						<h4>Mandanos tus datos...</h4>
+					</div>					
+					<form action="#" method="post" role="form">
+						<div class="col-md-4 col-sm-4 wow fadeIn" data-wow-delay="0.3s">
+							<input type="text" placeholder="Nombre" class="form-control">
+						</div>
+						<div class="col-md-4 col-sm-4 wow fadeIn" data-wow-delay="0.3s">
+							<input type="email" placeholder="Email" class="form-control">
+						</div>
+						<div class="col-md-4 col-sm-4 wow fadeIn" data-wow-delay="0.3s">
+							<input type="text" placeholder="Asunto" class="form-control">
+						</div>
+						<div class="col-md-12 col-sm-12 wow fadeIn" data-wow-delay="0.9s">
+							<textarea class="form-control" rows="5" placeholder="Mensaje"></textarea>
+						</div>
+						<div class="col-md-offset-3 col-sm-offset-3 col-sm-6 col-md-6 wow fadeIn" data-wow-delay="0.3s">
+							<input type="submit" value="Enviar" class="form-control">
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- end contact -->
+	<footer>
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<ul class="social-icon wow fadeIn" data-wow-delay="0.3s">
+						<li><a href="#" class="fa fa-youtube"></a></li>
+						<li><a href="#" class="fa fa-google"></a></li>
+						<li><a href="#" class="fa fa-instagram"></a></li>
+					</ul>
+					<p class="wow bounceIn">Copyright &copy; 2025 <span></span>
+                    . Ver: <a rel="nofollow noopener" href="https://templatemo.com"><span>Terminos y condiciones</span></a></p>
+				</div>
+			</div>
+		</div>
+	</footer>
+	<script src="js/jquery.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/jquery.flexslider.js"></script>
+	<script src="js/isotope.js"></script>
+	<script src="js/imagesloaded.min.js"></script>
+	<script src="js/smoothscroll.js"></script>
+	<script src="js/wow.min.js"></script>
+	<script src="js/custom.js"></script>
+</body>
+</html>
